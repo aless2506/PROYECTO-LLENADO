@@ -88,4 +88,4 @@ Python (FastAPI):
 ## 3. Siguiente paso natural
 
 El backend en FastAPI que una el ESP32 (MQTT) con PostgreSQL y sirva estos
-mismos endpoints al frontend. Si quieres, lo armamos en la siguiente sesión.
+mismos endpoints al frontend. 
